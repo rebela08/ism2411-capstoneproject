@@ -1,1 +1,13 @@
-# ism2411-capstoneproject
+# ISM2411 Capstone Project - Business Data Analysis
+
+**Name:** Rebel Ashley
+
+
+
+## How to Run
+
+From this folder:
+
+```
+python3 capstonerashley.py
+```
