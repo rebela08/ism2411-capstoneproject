@@ -35,6 +35,9 @@ print("\nRaw descriptive statistics:")
 print(df.describe(include="all").T)
 
 # ── 2. CLEAN ──────────────────────────────────────────────────
+
+#Observed Issues: Column names are inconsistently capitalized and spaced, invoice dates are inconsistent in format and contain blank values, as well as invalid entries that cannot be parsed. Invoice amounts are also stored as text, including the dollar signs and commas, as opposed to numeric values. Furthermore, some invoice amounts are negative, yet do represent credit memos and should be preserved. Expense categories also contain inconsistent capitilization, spacing, and typos. Some text and numeric fields also contain missing values, including department and days_to_pay. The dataset also contains exact duplicate records, as well as impossible placeholders.
+
 # Standardize column names so the script can use organized names.
 df.columns = df.columns.str.strip().str.lower().str.replace(r"\s+", "_", regex=True)
 
