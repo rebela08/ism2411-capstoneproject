@@ -9,5 +9,5 @@
 From this folder:
 
 ```
-python3 capstonerashley.py
+python3 capstone_rashley.py
 ```
